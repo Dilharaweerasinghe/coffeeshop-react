@@ -1,16 +1,27 @@
-# React + Vite
+Coffee Shop Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features
 
-Currently, two official plugins are available:
+Hero Section: An engaging landing page with a unique tagline and a background that sets the coffee shop's mood.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+About Us: Insightful information about the cafe’s history and special atmosphere.
 
-## React Compiler
+Menu Section: A curated list of 6+ items including high-quality images, descriptions, and sample pricing.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Services Section: Highlights key offerings such as Dine-in, Takeaway, Free Wi-Fi, and a dedicated Work/Study space.
 
-## Expanding the ESLint configuration
+Gallery: A responsive grid showcasing high-quality images of the cafe's environment.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Contact & Ordering: Includes shop location details, an embedded Google Map, and a functional WhatsApp Ordering System.
+
+Fully Responsive: Optimized for a seamless experience across Mobile, Tablet, and Desktop devices
+
+Technologies Used
+  React.js: Core frontend framework.
+
+  Tailwind CSS: For modern, utility-first styling and responsiveness.
+
+  How to Run the Project
+
+  Clone the repository
+  
