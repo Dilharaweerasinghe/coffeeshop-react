@@ -17,9 +17,13 @@ Features
 *Fully Responsive: Optimized for a seamless experience across Mobile, Tablet, and Desktop devices
 
 *Technologies Used
+  
   React.js: Core frontend framework.
+  
   Tailwind CSS: For modern, utility-first styling and responsiveness
+
 *How to Run the Project
+ 
  -Clone the repository: https://github.com/Dilharaweerasinghe/coffeeshop-react.git
  
  -Navigate to the project folder: cd coffee-shop-website/coffee-shop-website-react
